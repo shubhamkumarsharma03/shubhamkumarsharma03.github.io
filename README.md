@@ -3,7 +3,7 @@
 Welcome to the source code of my personal portfolio website. This project showcases my skills, projects, and professional background, built with modern web technologies for performance and interactivity.
 
 ## 🚀 Live Demo
-[Visit Portfolio](https://shubhamksharma.me/)
+[Visit Portfolio](https://shubhamkumarsharma03.github.io/)
 
 ## 🛠️ Tech Stack
 
