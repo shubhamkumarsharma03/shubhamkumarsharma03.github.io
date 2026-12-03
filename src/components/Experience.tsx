@@ -25,10 +25,7 @@ const experiences = [
             'Debug, optimize, and document backend modules',
             'Deliver weekly progress updates and API documentation'
         ],
-        image: '/assets/OfferLetter-1.png',
-        badges: [
-            '/assets/OfferLetter-2.png'
-        ],
+        image: '/assets/Shubham_iw_certificate.jpg',
         link: null,
         type: 'Internship'
     },
